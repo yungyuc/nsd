@@ -1,5 +1,6 @@
 .ipynb_checkpoints/
+.DS_Store
+.vscode/
+_build/
 __pycache__/
-tmp/
 *.pyc
-*.pyo
