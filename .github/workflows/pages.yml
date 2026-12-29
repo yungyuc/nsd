@@ -1,0 +1,45 @@
+# Build the course notes, and publish them on GitHub Pages from master.
+
+name: pages
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+      - run: pip install -r requirements.txt
+      - run: make html
+      - if: github.event_name == 'push'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _build/html
+
+  deploy:
+    # A copy of the repository has no page to publish to.
+    if: github.event_name == 'push' && github.repository == 'yungyuc/nsd'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    # Publish one state after the other.
+    concurrency: pages
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
+
+# vim: set ff=unix fenc=utf8 et sw=2 ts=2 sts=2:
