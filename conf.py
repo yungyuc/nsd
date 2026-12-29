@@ -19,6 +19,7 @@ highlight_language = 'none'
 
 html_theme = 'furo'
 html_title = project
+html_favicon = 'favicon.svg'
 html_codeblock_linenos_style = 'inline'
 
 intersphinx_mapping = {
