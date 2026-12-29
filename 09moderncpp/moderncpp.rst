@@ -1538,6 +1538,6 @@ References
   <https://en.cppreference.com/w/cpp/language/lambda>`__ at cppreference.com .
 
 .. [4] `C++ Lambdas Under The Hood
-  <https://web.mst.edu/~nmjxv3/articles/lambdas.html>`__
+  <https://web.archive.org/web/20220122052720/https://web.mst.edu/~nmjxv3/articles/lambdas.html>`__ (archived copy)
 
 .. vim: set ff=unix fenc=utf8 sw=2 ts=2 sts=2:

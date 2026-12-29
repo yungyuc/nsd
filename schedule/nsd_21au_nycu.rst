@@ -192,7 +192,7 @@ distribution of data for parallel computing.  The connectivity between mesh
 elements can be represented as a graph for partitioning.  The
 graph-partitioning problem is useful to minimizing the communication between
 sub-mesh.  There have been codes developed for this, e.g., `METIS
-<http://glaros.dtc.umn.edu/gkhome/views/metis>`__, and `SCOTCH
+<https://github.com/KarypisLab/METIS>`__, and `SCOTCH
 <https://www.labri.fr/perso/pelegrin/scotch/>`__.
 
 .. _nsd-21au-project-polybool:
