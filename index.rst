@@ -57,7 +57,7 @@ There are four parts of technical materials: :ref:`nsd-part-fundamental`,
 
 .. seealso::
 
-  The former versions can be found in `the lecture note of numerical software
-  development <https://yungyuc.github.io/nsd>`__.
+  The former versions can be found in `the notebooks of the earlier courses
+  <https://github.com/yungyuc/nsd/tree/master/notebook>`__.
 
 .. vim: set ff=unix fenc=utf8 sw=2 ts=2 sts=2 tw=79:

@@ -255,7 +255,7 @@ The graph partitioning code should support:
 
 .. admonition:: References
 
-  * `METIS <http://glaros.dtc.umn.edu/gkhome/views/metis>`__
+  * `METIS <https://github.com/KarypisLab/METIS>`__
   * `SCOTCH <https://www.labri.fr/perso/pelegrin/scotch/>`__
 
 .. _nsd-22au-project-rtree:
