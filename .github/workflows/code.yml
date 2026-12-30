@@ -1,0 +1,29 @@
+# Build and run the example code of the course notes.
+
+name: code
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        unit: [03cpp, 04matrix, 05cache, 06simd, 07mem, 08smart, 09moderncpp]
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install MKL
+        if: contains(fromJSON('["03cpp", "04matrix", "05cache"]'), matrix.unit)
+        run: |
+          sudo apt-get -q update
+          sudo DEBIAN_FRONTEND=noninteractive \
+            apt-get -qy install --no-install-recommends libmkl-dev
+      - run: g++ --version
+      - run: contrib/test_code.sh ${{ matrix.unit }}
