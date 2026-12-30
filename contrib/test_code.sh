@@ -8,9 +8,13 @@
 # units listed below are tested.  The script goes on after a failure, and its
 # exit status is 1 if any example failed.
 #
-# On Linux, units 03cpp, 04matrix, and 05cache need MKL (libmkl-dev on Ubuntu).
+# On Linux, units 03cpp, 04matrix, 05cache, and 11arraydesign need MKL
+# (libmkl-dev on Ubuntu).  Units 10cpppy and 11arraydesign need Python with
+# pybind11.  In addition, 10cpppy needs setuptools, and 11arraydesign needs
+# NumPy and Matplotlib.
 
-UNITS="03cpp 04matrix 05cache 06simd 07mem 08smart 09moderncpp"
+UNITS="03cpp 04matrix 05cache 06simd 07mem 08smart 09moderncpp 10cpppy"
+UNITS="${UNITS} 11arraydesign"
 
 cd "$(dirname "$0")/.." || exit 1
 
@@ -72,6 +76,23 @@ test_09moderncpp() {
   run_make 09moderncpp/code/03_elision default runall
   run_make 09moderncpp/code/04_template default runall
   run_make 09moderncpp/code/05_lambda default runall
+}
+
+# The scripts that make the figures are left out because they need the libst
+# module of another project.
+test_10cpppy() {
+  run_make 10cpppy/code/pybind11_python_example run
+}
+
+# The examples write the figures of the notes.  Work on a copy to keep those
+# files, and remove the figures there so that make runs every example.
+test_11arraydesign() {
+  local tmp
+  tmp="$(mktemp -d)" || exit 1
+  cp -r 11arraydesign "${tmp}/"
+  rm -f "${tmp}"/11arraydesign/image/*.png
+  MPLBACKEND=Agg run_make "${tmp}/11arraydesign/code" default
+  rm -rf "${tmp}"
 }
 
 # shellcheck disable=SC2086  # UNITS is split into words on purpose.
