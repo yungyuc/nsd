@@ -15,12 +15,16 @@ else
 INC += -I${MKLROOT}/include
 MKLLIB ?= ${MKLROOT}/lib/intel64
 endif
-MKLEXT ?= so
+# The shared libraries of MKL do not find each other when Python loads the
+# module, so link the static ones.
+MKLEXT ?= a
 
 LINKFLAGS := \
+	-Wl,--start-group \
 	${MKLLIB}/libmkl_intel_lp64.${MKLEXT} \
 	${MKLLIB}/libmkl_sequential.${MKLEXT} \
 	${MKLLIB}/libmkl_core.${MKLEXT} \
+	-Wl,--end-group \
 	-lpthread -lm -ldl
 endif
 
