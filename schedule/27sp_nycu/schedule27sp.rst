@@ -11,17 +11,16 @@ NSD Schedule 2027 Spring NYCU
 
   **Read carefully before taking the course.**
 
-Learn science and engineering by building numerical software using AI coding
-agents.  You will build open-source software using Python and C++ and
-experience:
+Learn science and engineering by building open-source numerical software using
+Python and C++.  You will experience:
 
 * developing useful code with AI coding agents
 * scientific and high-performance computing
 * C++ applications
 
-You will learn how to let AI teach you code development.  There will **not** be
-lectures.  But you are **required** to attend the meetings to discuss the
-course notes and the term project.
+The course lets AI teach you code development.  There will **not** be lectures.
+But you are **required** to attend the meetings to discuss the course notes and
+the term project.
 
 The semester is divided into 4 :ref:`sprints <nsd-27sp-sprints>` (periods):
 
@@ -40,11 +39,10 @@ homework assignments using both GitHub PR (the homework repository
 https://github.com/yungyuc/nsdhw_27sp) and E3.
 
 The discussion grading is based on your attendance and the quality of your
-weekly report.  Submit the report as a GitHub PR to the homework repository
-before the next meeting.  You can submit at most one report per week before the
-presentation.  If you do not attend the meeting, your discussion score of the
-week is zero.  The grading will use the 10 best weeks.  Each carries equal
-weight.
+weekly report.  Submit the report as a GitHub PR to the homework repository by
+the end of Friday in the same week.  You can submit at most one report per
+week.  If you do not attend the meeting, your discussion score of the week is
+zero.  The grading will use the 10 best weeks.  Each carries equal weight.
 
 You may use AI for everything, but you **must** be able to explain what you
 submit.
@@ -87,19 +85,15 @@ No Additional Enrollment
 ========================
 
 If the enrollment system says the course is full, it is full.  I do not accept
-additional enrollment and you do not need to ask.
-
-If you want to enroll but cannot get it in the beginning, sit in and wait.  Not
-a lot of students want to take a course that requires attendance every Monday
-evening.  You will be able to enroll later.
+additional enrollment (you do not need to ask).  You are welcome to join the
+meetings regardless of the enrollment status.  Only enrolled students will have
+their homework and reports graded.
 
 Time Table
 ==========
 
-The meetings are at 18:30 -- 21:20 every Monday in the classroom EC329.  The
-hours are the periods A, B, and C of the `NYCU period table
-<https://coz.aa.nycu.edu.tw/classroom>`__.  The dates follow the NYCU calendar.
-There is no meeting on two holidays:
+The meetings are at 18:30 -- 21:20 every Monday in the classroom EC329.  There
+is no meeting on two holidays:
 
 * March 1, the day off for Peace Memorial Day
 * April 5, in the holidays of Children's Day and Tomb Sweeping Day (April 3 to
