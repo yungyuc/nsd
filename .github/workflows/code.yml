@@ -26,6 +26,7 @@ jobs:
           - 10cpppy
           - 11arraydesign
     runs-on: ubuntu-26.04
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
       - name: Install MKL
